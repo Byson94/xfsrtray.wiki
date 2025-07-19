@@ -119,7 +119,7 @@ This flag can be used to set the tray's width and height based on the number of 
 **Example**:
 
 ```bash
-xfsrtray --set-to-item-width
+xfsrtray --set-to-content-size
 ```
 
 > [!IMPORTANT]
